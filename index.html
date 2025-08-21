@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>app29｜Mini Sum Calc</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>🧮 app29｜Mini Sum Calc</h1>
+
+    <section class="card">
+      <div class="field">
+        <label>項目A（金額）</label>
+        <input id="amountAInput" type="number" inputmode="decimal" placeholder="0" />
+      </div>
+
+      <div class="field">
+        <label>項目B（金額）</label>
+        <input id="amountBInput" type="number" inputmode="decimal" placeholder="0" />
+      </div>
+
+      <div class="field">
+        <label>項目C（金額）</label>
+        <input id="amountCInput" type="number" inputmode="decimal" placeholder="0" />
+      </div>
+
+      <hr />
+
+      <p class="total">
+        合計：<strong id="totalText">0</strong>
+      </p>
+      <p id="statusText" class="status">💡 数字を入れると自動で合計します</p>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
